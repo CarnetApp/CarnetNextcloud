@@ -1,3 +1,7 @@
+# Version 0.25.16
+
+Fix nc 35 compatibility thanks to Apfelwurm
+
 # Version 0.25.14
 
 Fix nc33-nc34 compatibility, with help from @tareko @sstefanov and @zentala
